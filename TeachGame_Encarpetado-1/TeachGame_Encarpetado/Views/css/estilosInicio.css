@@ -1,0 +1,72 @@
+/* ===========================
+   Estilos generales
+=========================== */
+body {
+  background: linear-gradient(135deg, #6f42c1, #9b59b6); /* Fondo morado con degradado */
+  color: #fff; /* Texto en blanco para contraste */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+.navbar {
+  background-color: transparent !important;
+}
+
+.navbar .nav-link {
+  color: #2b08f7 !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #111111 !important; /* Amarillo dorado al pasar */
+}
+
+/* ===========================
+   Banner
+=========================== */
+#banner {
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* ===========================
+   Tarjetas
+=========================== */
+.card {
+  background-color: #f8f9fa;
+  border-radius: 15px;
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 18px rgba(0, 0, 0, 0.35);
+}
+
+.card img {
+  border-radius: 10px;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+/* ===========================
+   Modales
+=========================== */
+.modal-content {
+  border-radius: 12px;
+  background-color: #5f3eb9;
+}
+
+/* ===========================
+   Utilidades
+=========================== */
+.text-center {
+  text-align: center;
+}
+

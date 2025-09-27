@@ -1,0 +1,52 @@
+/* Fondo morado difuminado */
+body {
+  background: linear-gradient(135deg, #6a0dad, #9b30ff, #b266ff);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  min-height: 100vh;
+  color: #fff;
+}
+
+
+/* Iconos en círculo con efecto de sombra y sobresalir */
+.icons-social-networks .rounded-circle {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  background-color: white; /* Fondo blanco para contraste */
+}
+
+/* Aumentar tamaño del ícono al pasar el cursor */
+.icons-social-networks .rounded-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Ajustar tamaño de los íconos dentro */
+.icons-social-networks img {
+  width: 40px;
+  height: 40px;
+}
+
+/* Títulos debajo de los iconos */
+.icons-social-networks h3 {
+  color: #fff;
+  margin-top: 5px;
+}
+
+/* Ajuste navbar para que combine */
+.navbar-main {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Título principal */
+h1 {
+  margin-top: 120px;
+  font-weight: bold;
+  color: white;
+}

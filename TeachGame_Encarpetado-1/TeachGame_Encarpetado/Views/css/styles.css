@@ -1,0 +1,79 @@
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 10vh;
+  padding: 20px;
+}
+.login-container {
+  text-align: center;
+  max-width: 360px;
+  width: 100%;
+}
+.logo {
+  width: 150px;
+  margin: 0 auto 30px;
+}
+.input-field {
+  width: 80%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: #A8FF15;
+  font-size: 1rem;
+  outline: none;
+  color: #000;
+}
+.btn {
+  display: inline-block;
+  padding: 15px 60px;
+  margin-top: 10px;
+  border: 3px solid #7D3EFF;
+  border-radius: 30px;
+  background-color: #66F0FF;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.2s;
+  text-decoration: none;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.categories {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+
+}
+.category-item {
+  flex: 1;
+  text-align: center;
+}
+.category-item img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+}
+.category-item p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+}
+.category-item a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.2s;
+}
